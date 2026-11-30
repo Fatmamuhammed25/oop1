@@ -1,0 +1,15 @@
+D:\ROUTE\Taskoop1\Taskoop1\bin\Debug\net10.0\Taskoop1.exe
+D:\ROUTE\Taskoop1\Taskoop1\bin\Debug\net10.0\Taskoop1.deps.json
+D:\ROUTE\Taskoop1\Taskoop1\bin\Debug\net10.0\Taskoop1.runtimeconfig.json
+D:\ROUTE\Taskoop1\Taskoop1\bin\Debug\net10.0\Taskoop1.dll
+D:\ROUTE\Taskoop1\Taskoop1\bin\Debug\net10.0\Taskoop1.pdb
+D:\ROUTE\Taskoop1\Taskoop1\obj\Debug\net10.0\Taskoop1.GeneratedMSBuildEditorConfig.editorconfig
+D:\ROUTE\Taskoop1\Taskoop1\obj\Debug\net10.0\Taskoop1.AssemblyInfoInputs.cache
+D:\ROUTE\Taskoop1\Taskoop1\obj\Debug\net10.0\Taskoop1.AssemblyInfo.cs
+D:\ROUTE\Taskoop1\Taskoop1\obj\Debug\net10.0\Taskoop1.csproj.CoreCompileInputs.cache
+D:\ROUTE\Taskoop1\Taskoop1\obj\Debug\net10.0\Taskoop1.dll
+D:\ROUTE\Taskoop1\Taskoop1\obj\Debug\net10.0\refint\Taskoop1.dll
+D:\ROUTE\Taskoop1\Taskoop1\obj\Debug\net10.0\Taskoop1.pdb
+D:\ROUTE\Taskoop1\Taskoop1\obj\Debug\net10.0\Taskoop1.genruntimeconfig.cache
+D:\ROUTE\Taskoop1\Taskoop1\obj\Debug\net10.0\ref\Taskoop1.dll
+D:\ROUTE\Taskoop1\Taskoop1\obj\Debug\net10.0\Taskoop1.csproj.Up2Date
